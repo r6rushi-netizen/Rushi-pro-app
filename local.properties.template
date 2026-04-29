@@ -1,0 +1,6 @@
+# Android SDK location
+# Update this path to your Android SDK installation
+sdk.dir=/path/to/android/sdk
+
+# Gradle settings
+org.gradle.jvmargs=-Xmx2048m
