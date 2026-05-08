@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Rushi Pro Plus</string>
+    <string name="app_name">Rushikesh</string>
     <string name="app_tagline">by Optima HR</string>
     <string name="btn_scan_resume">Scan Resume</string>
     <string name="btn_add_candidate">Add Candidate</string>
