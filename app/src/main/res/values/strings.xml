@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rushi Pro Plus</string>
+    <string name="app_tagline">by Optima HR</string>
+    <string name="btn_scan_resume">Scan Resume</string>
+    <string name="btn_add_candidate">Add Candidate</string>
+    <string name="btn_view_candidates">View Candidates</string>
+    <string name="welcome_message">Smart Recruitment Management</string>
+</resources>
